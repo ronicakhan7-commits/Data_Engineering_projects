@@ -1,6 +1,6 @@
-Data Engineering Projects Journey
 
-Data engineering learning journey: practical projects and scripts built with EXCEL, SQL, Python, and modern data stack tools.
+
+Data analytics learning journey: practical projects and scripts built with EXCEL, SQL, Python, and power BI.
 
 ---
 
